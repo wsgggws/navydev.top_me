@@ -4,7 +4,7 @@
 
 同一个 WezTerm / Tmux 工作流，按顺序展示五个窗口：
 
-- 0:zsh：欢迎语“代码爱干净，码码要洗手”，输入 whoami、j top_me、ls fun/、tmux。进入 navydev.top_me 项目后，Tmux 自动恢复 navy:work session 与五个窗口，恢复完成时一起显示标签。
+- 0:zsh：欢迎语“代码爱干净，码码冇空”，输入 whoami、j top_me、ls fun/、tmux。进入 navydev.top_me 项目后，Tmux 自动恢复 navy:work session 与五个窗口，恢复完成时一起显示标签。
 - 1:nvim：单个 Tmux pane 内先输入 nvim，显示 LazyVim 启动页；按 Space Space 呼出 fzf 文件搜索，输入 api.py，左侧匹配文件、右侧预览，回车进入编辑。修改 Python 健康接口后用 :w 保存，再以 Ctrl+W → V 创建 Neovim 内部分屏，在右侧打开 tests/test_api.py 并编辑断言。测试编辑完成后保持双分屏，用 :wqa 一次保存全部 buffer 并退出 Neovim，两个分屏同时消失。底部始终标明 :w 是保存，:wqa 是全部保存退出。
 - 2:git：依次输入 gst、gcb feat/app、gd、make test、ga .、gc 提交、gl origin main --rebase、gp origin feat/app；显示 diff、全部测试通过、pre-commit Ruff lint / format 与 pytest 检查、rebase 成功及创建 PR 的链接。
 - 3:ops：左上 docker logs -f api，左下 curl 请求；右上 MySQL 查询，右下 Redis 缓存操作。请求发出后日志同步显示成功响应。
