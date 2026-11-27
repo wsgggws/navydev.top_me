@@ -20,7 +20,6 @@ export interface WorkspaceWindow {
 export const ATTACH_AT = 3.32;
 export const WINDOWS: WorkspaceWindow[] = [
   { name: "zsh", layout: "single", at: 0, panes: [{ title: "zsh · ~/github", lines: [
-    { at: 0.1, tone: "accent", text: "代码爱干净，码码冇空" },
     { at: 0.5, tone: "command", text: "whoami" },
     { at: 0.82, text: "navy / software engineer" },
     { at: 1.3, tone: "command", text: "j top_me" },

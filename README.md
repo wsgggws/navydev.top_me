@@ -19,7 +19,7 @@
 
 | 窗口 | 布局 | 工作流 |
 | --- | --- | --- |
-| `0:zsh` | 单 pane | 欢迎语；`whoami` → `j top_me` → `ls fun/` → `tmux`，自动恢复 session 与五个窗口标签 |
+| `0:zsh` | 单 pane | `whoami` → `j top_me` → `ls fun/` → `tmux`，自动恢复 session 与五个窗口标签 |
 | `1:nvim` | 单 Tmux pane，Neovim 内部分屏 | 输入 `nvim` → LazyVim 启动页 → `Space Space` 唤出 fzf 搜索 → 输入 `api.py`、回车打开 → 编辑 → `Ctrl+W`、`V` 左右分屏 → 编辑 Python 测试 → 保存并退出 |
 | `2:git` | 单 pane | `gst` → `gcb feat/app` → `gd` → `make test` → `ga .` → `gc -m"feat(app): update api.py and add Python tests"` → `gl origin main --rebase` → `gp origin feat/app`；显示 pre-commit 检查与创建 PR 的链接 |
 | `3:ops` | 四 pane | 左上 Docker 日志，左下 curl 请求；右上 MySQL 查询，右下 Redis 缓存操作 |
